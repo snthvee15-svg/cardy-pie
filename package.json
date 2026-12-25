@@ -1,5 +1,5 @@
 {
-  "name": "cardy-pie-catalog",
+  "name": "cardy-pie",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -12,8 +12,7 @@
     "@supabase/supabase-js": "^2.49.1",
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-router-dom": "^6.28.1"
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
